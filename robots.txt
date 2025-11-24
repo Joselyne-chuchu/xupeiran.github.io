@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://xupeiran.github.io/sitemap.xml
